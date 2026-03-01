@@ -168,7 +168,6 @@ const msg2 = 'Hayys Baby sorry na mag usap na po tayo Miss na po kitaaa :<';
 
 function revealMessage() {
     const msgSection = document.getElementById('messageSection');
-    const letterSection = document.getElementById('letterSection');
 
     msgSection.classList.remove('hidden');
 
@@ -182,16 +181,20 @@ function revealMessage() {
         const msg2El = document.getElementById('typedMessage2');
         msg2El.classList.remove('hidden');
         typeText(msg2, 'typedMessage2', () => {
-            // After both messages typed, show letter
-            setTimeout(() => {
-                letterSection.classList.remove('hidden');
-                setTimeout(() => {
-                    letterSection.scrollIntoView({ behavior: 'smooth' });
-                }, 200);
-            }, 800);
+            // After both messages typed, show the Next button
+            document.getElementById('btnNext').classList.remove('hidden');
         });
     });
 }
+
+// Next button → reveal letter section
+document.getElementById('btnNext').addEventListener('click', () => {
+    const letterSection = document.getElementById('letterSection');
+    letterSection.classList.remove('hidden');
+    setTimeout(() => {
+        letterSection.scrollIntoView({ behavior: 'smooth' });
+    }, 200);
+});
 
 function typeText(text, elementId, callback) {
     const el = document.getElementById(elementId);

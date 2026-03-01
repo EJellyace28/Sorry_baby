@@ -1,5 +1,7 @@
 /* ==================== RESET & BASE ==================== */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -20,8 +22,10 @@ body {
 /* ==================== CURSOR TRAIL ==================== */
 #cursorTrail {
     position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     pointer-events: none;
     z-index: 9999;
     overflow: hidden;
@@ -39,8 +43,15 @@ body {
 }
 
 @keyframes trailFade {
-    0% { opacity: 0.8; transform: scale(1); }
-    100% { opacity: 0; transform: scale(0); }
+    0% {
+        opacity: 0.8;
+        transform: scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(0);
+    }
 }
 
 /* ==================== SECTION: SORRY ==================== */
@@ -70,8 +81,15 @@ body {
 }
 
 @keyframes softPulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.85; }
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.85;
+    }
 }
 
 .sorry-subtitle {
@@ -83,8 +101,15 @@ body {
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(15px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .scroll-hint {
@@ -104,8 +129,15 @@ body {
 }
 
 @keyframes bounce {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(8px); }
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
 }
 
 /* ==================== SECTION: PENGUINS ==================== */
@@ -199,11 +231,25 @@ body {
 }
 
 @keyframes wobble {
-    0% { transform: rotate(0deg); }
-    25% { transform: rotate(-5deg); }
-    50% { transform: rotate(5deg); }
-    75% { transform: rotate(-3deg); }
-    100% { transform: rotate(0deg); }
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(-5deg);
+    }
+
+    50% {
+        transform: rotate(5deg);
+    }
+
+    75% {
+        transform: rotate(-3deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
 }
 
 .penguin-body {
@@ -328,7 +374,8 @@ body {
     border-radius: 50%;
 }
 
-.p-wing-left, .p-wing-right {
+.p-wing-left,
+.p-wing-right {
     width: 16px;
     height: 36px;
     background: #2c2c2c;
@@ -357,13 +404,27 @@ body {
 }
 
 @keyframes waveLeft {
-    0%, 100% { transform: rotate(15deg); }
-    50% { transform: rotate(50deg); }
+
+    0%,
+    100% {
+        transform: rotate(15deg);
+    }
+
+    50% {
+        transform: rotate(50deg);
+    }
 }
 
 @keyframes waveRight {
-    0%, 100% { transform: rotate(-15deg); }
-    50% { transform: rotate(-50deg); }
+
+    0%,
+    100% {
+        transform: rotate(-15deg);
+    }
+
+    50% {
+        transform: rotate(-50deg);
+    }
 }
 
 /* Particle burst */
@@ -376,8 +437,15 @@ body {
 }
 
 @keyframes particleBurst {
-    0% { opacity: 1; transform: translate(0, 0) scale(1); }
-    100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(0.3); }
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) scale(0.3);
+    }
 }
 
 /* Fish */
@@ -394,8 +462,15 @@ body {
 }
 
 @keyframes fishFloat {
-    0% { opacity: 1; transform: translateY(0) scale(1); }
-    100% { opacity: 0; transform: translateY(-50px) scale(0.5); }
+    0% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-50px) scale(0.5);
+    }
 }
 
 /* Penguin label */
@@ -418,8 +493,10 @@ body {
 /* ==================== SECTION: CONFIRMATION ==================== */
 .confirm-section {
     position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     z-index: 1000;
     display: flex;
     justify-content: center;
@@ -431,7 +508,8 @@ body {
 }
 
 .confirm-overlay {
-    width: 100%; height: 100%;
+    width: 100%;
+    height: 100%;
     background: rgba(10, 5, 20, 0.85);
     display: flex;
     justify-content: center;
@@ -440,8 +518,13 @@ body {
 }
 
 @keyframes overlayFadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
 .confirm-card {
@@ -459,14 +542,23 @@ body {
 }
 
 @keyframes cardPop {
-    0% { transform: scale(0); opacity: 0; }
-    100% { transform: scale(1); opacity: 1; }
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
 }
 
 .confetti-container {
     position: absolute;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     pointer-events: none;
     overflow: hidden;
 }
@@ -481,8 +573,15 @@ body {
 }
 
 @keyframes confettiFall {
-    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
-    100% { transform: translateY(400px) rotate(720deg); opacity: 0; }
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(400px) rotate(720deg);
+        opacity: 0;
+    }
 }
 
 .confirm-emoji {
@@ -492,8 +591,13 @@ body {
 }
 
 @keyframes celebrateBounce {
-    from { transform: scale(1) rotate(-5deg); }
-    to { transform: scale(1.15) rotate(5deg); }
+    from {
+        transform: scale(1) rotate(-5deg);
+    }
+
+    to {
+        transform: scale(1.15) rotate(5deg);
+    }
 }
 
 .confirm-title {
@@ -560,8 +664,15 @@ body {
 }
 
 @keyframes slideUp {
-    from { transform: translateY(30px); opacity: 0; }
-    to { transform: translateY(0); opacity: 1; }
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
 }
 
 .card-icon {
@@ -602,8 +713,15 @@ body {
 }
 
 @keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0; }
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
 }
 
 .message-text.second {
@@ -618,6 +736,32 @@ body {
     text-align: center;
     font-size: 1.5rem;
     margin-top: 1rem;
+}
+
+.btn-next {
+    display: block;
+    margin: 1.5rem auto 0;
+    padding: 12px 36px;
+    font-size: 1rem;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    background: linear-gradient(135deg, #ff6b9d, #ff85a1);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(255, 107, 157, 0.4);
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.btn-next:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(255, 107, 157, 0.6);
+}
+
+.btn-next.hidden {
+    display: none;
 }
 
 /* ==================== SECTION: LETTER ==================== */
@@ -756,11 +900,27 @@ body {
 }
 
 @keyframes heartBeat {
-    0%, 100% { transform: scale(1); }
-    14% { transform: scale(1.3); }
-    28% { transform: scale(1); }
-    42% { transform: scale(1.3); }
-    70% { transform: scale(1); }
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    14% {
+        transform: scale(1.3);
+    }
+
+    28% {
+        transform: scale(1);
+    }
+
+    42% {
+        transform: scale(1.3);
+    }
+
+    70% {
+        transform: scale(1);
+    }
 }
 
 .accepted-title {
@@ -778,8 +938,10 @@ body {
 
 .emoji-rain {
     position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     pointer-events: none;
     z-index: 100;
     overflow: hidden;
@@ -793,8 +955,15 @@ body {
 }
 
 @keyframes rain {
-    0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
-    100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
 }
 
 /* ==================== CLICK RIPPLE ==================== */
@@ -810,8 +979,15 @@ body {
 }
 
 @keyframes rippleExpand {
-    0% { transform: scale(0); opacity: 1; }
-    100% { transform: scale(4); opacity: 0; }
+    0% {
+        transform: scale(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(4);
+        opacity: 0;
+    }
 }
 
 /* ==================== RESPONSIVE ==================== */
