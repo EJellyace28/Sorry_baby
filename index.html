@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry 💕</title>
+    <meta name="description" content="A heartfelt apology with penguins">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cursor trail container -->
+    <div id="cursorTrail"></div>
+
+    <!-- SECTION 1: Sorry Header -->
+    <section class="sorry-section" id="sorrySection">
+        <h1 class="sorry-title" id="sorryTitle">Sorry 😢</h1>
+        <p class="sorry-subtitle">I know I messed up...</p>
+        <div class="scroll-hint">
+            <span>Tap the penguins to unlock my message</span>
+            <div class="arrow-down">▼</div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: Feed the Penguins -->
+    <section class="penguin-section" id="penguinSection">
+        <h2 class="section-heading">🐧 Feed All 7 Penguins 🐧</h2>
+        <p class="penguin-instruction">Click each penguin to give them a fish! 🐟</p>
+        <div class="penguin-progress">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="progress-text" id="progressText">0 / 7 fed</span>
+        </div>
+        <div class="penguin-grid" id="penguinGrid">
+            <!-- Penguins generated via JS -->
+        </div>
+    </section>
+
+    <!-- SECTION 2.5: Confirmation Card (appears after all penguins fed) -->
+    <section class="confirm-section hidden" id="confirmSection">
+        <div class="confirm-overlay" id="confirmOverlay">
+            <div class="confirm-card" id="confirmCard">
+                <div class="confetti-container" id="confettiContainer"></div>
+                <div class="confirm-emoji">🎉</div>
+                <h2 class="confirm-title">All Penguins Fed!</h2>
+                <p class="confirm-text">You made them all happy! 🐧💕<br>Now here's something special for you...</p>
+                <button class="btn-continue" id="btnContinue">Read My Message 💌</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Special Message (hidden until continue) -->
+    <section class="message-section hidden" id="messageSection">
+        <div class="message-card">
+            <div class="card-icon">💌</div>
+            <h2 class="card-title">My Special Message For You</h2>
+            <div class="card-body">
+                <p class="message-text" id="typedMessage"></p>
+                <p class="message-text second hidden" id="typedMessage2"></p>
+            </div>
+            <div class="card-hearts">💕💕💕</div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Apology Letter -->
+    <section class="letter-section hidden" id="letterSection">
+        <div class="letter-paper">
+            <div class="letter-stamp">📮</div>
+            <h2 class="letter-title">Apology Letter</h2>
+            <div class="letter-divider"></div>
+            <p class="letter-body">
+                This person is sad because he hurts your feelings. 😔
+            </p>
+            <p class="letter-body italic">
+                He promises to do better and to always make you feel loved and valued. He knows he messed up, and he's
+                truly, deeply sorry.
+            </p>
+            <div class="letter-signature">— With all my love 💗</div>
+            <div class="letter-divider"></div>
+            <div class="button-container" id="buttonContainer">
+                <button class="btn-accept" id="btnAccept">Accept It 💖</button>
+                <button class="btn-no" id="btnNo">No 😤</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: Accepted screen -->
+    <section class="accepted-section hidden" id="acceptedSection">
+        <div class="accepted-content">
+            <div class="big-heart" id="bigHeart">❤️</div>
+            <h1 class="accepted-title">Thank You, Baby! 🥹💕</h1>
+            <p class="accepted-text">I promise to be better. I love you so much!</p>
+            <div class="emoji-rain" id="emojiRain"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
